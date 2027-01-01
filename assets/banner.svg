@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <rect width="1200" height="320" rx="24" fill="#0f2e2e"/>
+  <path d="M0 250 Q 300 170 600 230 T 1200 210 V320 H0 Z" fill="#14532d"/>
+  <path d="M0 275 Q 350 215 700 260 T 1200 250" stroke="#fbbf24" stroke-width="5" fill="none" stroke-dasharray="16 12"/>
+  <circle cx="120" cy="262" r="10" fill="#fbbf24"/>
+  <circle cx="600" cy="238" r="10" fill="#fbbf24"/>
+  <circle cx="1080" cy="252" r="10" fill="#fbbf24"/>
+  <text x="80" y="110" font-family="Arial,sans-serif" font-size="54" font-weight="bold" fill="#f0fdf4">Long-Distance Cycling</text>
+  <text x="82" y="162" font-family="Arial,sans-serif" font-size="30" fill="#bbf7d0">Multi-week, hotel-based tour planning</text>
+  <text x="82" y="205" font-family="Arial,sans-serif" font-size="24" fill="#86efac">Daily stages · climbing load · rest days · honest budget</text>
+</svg>

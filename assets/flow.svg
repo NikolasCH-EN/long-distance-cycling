@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="240" viewBox="0 0 1100 240">
+  <rect width="1100" height="240" rx="16" fill="#0f2e2e"/>
+  <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+    <rect x="30" y="70" width="180" height="100" rx="12" fill="#16a34a"/>
+    <text x="120" y="112" font-size="21" font-weight="bold" fill="#fff">RIDER</text>
+    <text x="120" y="144" font-size="16" fill="#fff">real daily range</text>
+    <text x="232" y="128" font-size="28" fill="#bbf7d0">→</text>
+    <rect x="255" y="70" width="180" height="100" rx="12" fill="#f59e0b"/>
+    <text x="345" y="112" font-size="21" font-weight="bold" fill="#111">TOWNS</text>
+    <text x="345" y="144" font-size="16" fill="#111">lodging anchors</text>
+    <text x="457" y="128" font-size="28" fill="#bbf7d0">→</text>
+    <rect x="480" y="70" width="180" height="100" rx="12" fill="#0ea5e9"/>
+    <text x="570" y="112" font-size="21" font-weight="bold" fill="#fff">STAGES</text>
+    <text x="570" y="144" font-size="16" fill="#fff">km + climbing</text>
+    <text x="682" y="128" font-size="28" fill="#bbf7d0">→</text>
+    <rect x="705" y="70" width="180" height="100" rx="12" fill="#a855f7"/>
+    <text x="795" y="112" font-size="21" font-weight="bold" fill="#fff">REST</text>
+    <text x="795" y="144" font-size="16" fill="#fff">every 5-7 days</text>
+    <text x="907" y="128" font-size="28" fill="#bbf7d0">→</text>
+    <rect x="930" y="70" width="150" height="100" rx="12" fill="#e11d48"/>
+    <text x="1005" y="112" font-size="21" font-weight="bold" fill="#fff">BUDGET</text>
+    <text x="1005" y="144" font-size="16" fill="#fff">+ contingency</text>
+    <text x="550" y="42" font-size="26" font-weight="bold" fill="#f0fdf4">Towns before lines, rest before regret</text>
+    <text x="550" y="212" font-size="19" fill="#86efac">A tour you can leave is a tour you can start.</text>
+  </g>
+</svg>
+</atem:invoke>
+</atem:function_calls>

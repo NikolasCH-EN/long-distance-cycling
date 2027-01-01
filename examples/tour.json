@@ -1,0 +1,10 @@
+{"name": "coast-to-mountains-example", "start_date": "2028-09-05", "daily_km_target": 70, "daily_km_max": 95, "daily_climb_max_m": 900, "rest_every_days": 6, "lodging_per_night": 180, "food_per_day": 120, "currency": "CNY", "towns": [
+{"name": "Start City", "km_from_prev": 0, "climb_m": 0},
+{"name": "River Town", "km_from_prev": 66, "climb_m": 210},
+{"name": "Lake Town", "km_from_prev": 72, "climb_m": 340},
+{"name": "Old County Seat", "km_from_prev": 58, "climb_m": 480},
+{"name": "Pass Village", "km_from_prev": 64, "climb_m": 860},
+{"name": "Valley City", "km_from_prev": 70, "climb_m": 390},
+{"name": "Plain Town", "km_from_prev": 78, "climb_m": 150},
+{"name": "Forest Town", "km_from_prev": 69, "climb_m": 520},
+{"name": "Summit Town", "km_from_prev": 61, "climb_m": 780}]}
