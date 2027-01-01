@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Long-Distance Cycling — multi-week hotel-based tour planning" width="100%">
+  <img src="assets/banner.png" alt="Long-Distance Cycling — multi-week hotel-based tour planning" width="100%">
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@ This skill encodes that planning discipline, with a planner script that turns a 
 ## How it works
 
 <p align="center">
-  <img src="assets/flow.svg" alt="Rider, towns, stages, rest, budget" width="92%">
+  <img src="assets/flow.png" alt="Rider, towns, stages, rest, budget" width="92%">
 </p>
 
 | Stage | What the agent does |
@@ -76,8 +76,8 @@ long-distance-cycling/
 ├── README.md                           # you are here
 ├── LICENSE                             # MIT
 ├── assets/
-│   ├── banner.svg
-│   └── flow.svg
+│   ├── banner.png
+│   └── flow.png
 ├── scripts/
 │   └── plan_route.py                   # stage planner, stdlib only
 ├── references/
